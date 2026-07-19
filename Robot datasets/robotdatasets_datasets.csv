@@ -1,0 +1,80 @@
+name,source,collection,robot,rgb,depth,wrist,point_cloud,event,joint,eef,velocity,torque,force_torque,language,action,industrial,scale,notes
+ARMBench,Amazon · ICRA 2023,Curated,,1,0,0,0,0,0,0,0,0,0,none,0,1,235K 활동,Amazon 창고 pick-and-place. 19만 종 실제 상품. 분할·ID·불량 감지 레이블. action 없음.
+GraspNet-1Billion,SJTU MVIG · CVPR 2020,Curated,,1,1,0,1,0,0,0,0,0,0,none,0,1,190씬 · 10억 파지,"RGB-D + 포인트 클라우드. 88개 물체, 6DOF 파지 포즈 레이블. 카메라 캘리브레이션 완비."
+NIST-MOAD,NIST · 조립 벤치마크,Curated,,1,1,0,1,0,0,0,0,0,0,none,0,1,소규모,자동차·가구·전자 조립 부품 RGB-D + 3D 메시. 페그·기어·와이어·나사 표준 조립 태스크.
+AgiBot World,AgiBot · OpenDriveLab · IROS 2025,Curated,,1,1,1,0,0,1,1,1,1,1,natural,1,1,100만 궤적,가정40%·외식20%·산업20%·소매10%·오피스10%. 6축 F/T + 비주얼 촉각. CC BY-NC-SA.
+RH20T,SJTU · ICRA 2024,Curated,,1,1,1,0,0,1,1,1,1,1,natural,1,0,11만 seq · 20TB,4로봇(Franka/UR5/KUKA/Flexiv)·150+태스크. 절단·꽂기·접기 등 접촉 태스크. F/T+촉각 완비. arXiv:2307.00595
+REASSEMBLE,TU Wien · RSS 2025,Curated,,1,1,1,0,1,1,1,1,1,1,none,1,1,"4,551 demo",NIST Assembly Task Board 1. 기어·페그·커넥터·너트 4가지 조립. 성공+실패 레이블. 이벤트 카메라. arXiv:2502.05086
+Delta Robot F/T Assembly,CTU Prague · Zenodo 2024,Curated,,0,0,0,0,0,0,0,0,0,1,none,0,1,524 rec,델타 로봇 바퀴 조립 6D F/T 시계열. 250Hz. 이진 OK/NG 라벨. DOI:10.5281/zenodo.13641620
+RT-1 Robot Action,Open X-Embodiment (v1.0),Open X-Embodiment,Google Robot,1,1,0,0,0,1,1,0,0,0,template,1,0,"73,499 episodes",111 GB
+QT-Opt,Open X-Embodiment (v1.0),Open X-Embodiment,Kuka iiwa,1,0,0,0,0,1,1,0,0,0,none,1,0,"580,392 episodes",778 GB
+Berkeley Bridge,Open X-Embodiment (v1.0),Open X-Embodiment,WidowX,1,1,1,0,0,1,1,0,0,0,natural,1,0,"25,460 episodes",387 GB
+Freiburg Franka Play,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,1,1,0,0,1,1,0,0,0,template,1,0,"3,242 episodes",48 GB
+USC Jaco Play,Open X-Embodiment (v1.0),Open X-Embodiment,Jaco 2,1,0,1,0,0,1,1,0,0,0,template,1,0,976 episodes,9 GB
+Berkeley Cable Routing,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,0,1,0,0,1,1,0,0,0,none,1,1,"1,482 episodes",5 GB
+Roboturk,Open X-Embodiment (v1.0),Open X-Embodiment,Sawyer,1,1,0,0,0,1,1,0,0,0,template,1,0,"2,144 episodes",45 GB
+NYU VINN,Open X-Embodiment (v1.0),Open X-Embodiment,Hello Stretch,1,0,1,0,0,0,0,0,0,0,none,1,0,435 episodes,7 GB
+Austin VIOLA,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,0,1,0,0,1,1,0,0,0,template,1,0,135 episodes,10 GB
+Berkeley Autolab UR5,Open X-Embodiment (v1.0),Open X-Embodiment,UR5,1,1,1,0,0,1,1,0,0,0,template,1,0,896 episodes,76 GB
+TOTO Benchmark,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,0,0,0,0,1,1,0,0,0,none,1,0,901 episodes,128 GB
+Language Table,Open X-Embodiment (v1.0),Open X-Embodiment,xArm,1,0,0,0,0,1,1,0,0,0,natural,1,0,"442,226 episodes",399 GB
+Columbia PushT,Open X-Embodiment (v1.0),Open X-Embodiment,UR5,1,0,1,0,0,1,1,0,0,0,none,1,0,122 episodes,3 GB
+Stanford Kuka Multimodal,Open X-Embodiment (v1.0),Open X-Embodiment,Kuka iiwa,1,0,0,0,0,1,1,0,0,0,none,1,1,"3,000 episodes",32 GB
+NYU ROT,Open X-Embodiment (v1.0),Open X-Embodiment,xArm,1,0,0,0,0,1,1,0,0,0,template,1,0,14 episodes,
+Stanford HYDRA,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,0,1,0,0,1,1,0,0,0,template,1,0,550 episodes,72 GB
+Austin BUDS,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,0,1,0,0,1,1,0,0,0,none,1,0,50 episodes,1 GB
+NYU Franka Play,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,1,0,0,0,1,1,0,0,0,none,1,0,456 episodes,5 GB
+ManiSkill,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,1,1,0,0,1,1,0,0,0,template,1,0,"30,000 episodes",151 GB
+Furniture Bench,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,0,1,0,0,1,1,0,0,0,template,1,1,"5,100 episodes",110 GB
+CMU Franka Exploration,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,0,0,0,0,0,0,0,0,0,template,1,0,200 episodes,1 GB
+UCSD Kitchen,Open X-Embodiment (v1.0),Open X-Embodiment,xArm,1,0,0,0,0,1,1,0,0,0,natural,1,0,150 episodes,1 GB
+UCSD Pick Place,Open X-Embodiment (v1.0),Open X-Embodiment,xArm,1,0,0,0,0,1,1,0,0,0,template,1,0,"1,355 episodes",4 GB
+Austin Sailor,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,0,1,0,0,1,1,0,0,0,none,1,0,250 episodes,19 GB
+Austin Sirius,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,0,1,0,0,1,1,0,0,0,none,1,0,600 episodes,7 GB
+BC-Z,Open X-Embodiment (v1.0),Open X-Embodiment,Google Robot,1,0,0,0,0,1,1,0,0,0,template,1,0,"39,350 episodes",81 GB
+USC Cloth Sim,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,0,0,0,0,1,1,0,0,0,none,1,0,"1,000 episodes",
+Tokyo PR2 Fridge,Open X-Embodiment (v1.0),Open X-Embodiment,PR2,1,0,0,0,0,1,1,0,0,0,none,1,0,64 episodes,
+Tokyo PR2 Tabletop,Open X-Embodiment (v1.0),Open X-Embodiment,PR2,1,0,0,0,0,1,1,0,0,0,none,1,0,192 episodes,1 GB
+SayTap,Open X-Embodiment (v1.0),Open X-Embodiment,Unitree A1,0,0,0,0,0,1,1,0,0,0,natural,1,0,20 episodes,
+UTokyo xArm PickPlace,Open X-Embodiment (v1.0),Open X-Embodiment,xArm,1,0,1,0,0,1,1,0,0,0,none,1,0,95 episodes,1 GB
+UTokyo xArm Bimanual,Open X-Embodiment (v1.0),Open X-Embodiment,xArm,1,0,0,0,0,1,1,0,0,0,none,1,0,70 episodes,
+RoboNet,Open X-Embodiment (v1.0),Open X-Embodiment,Multi-Robot,1,0,0,0,0,1,1,0,0,0,none,1,1,"82,432 episodes",800 GB
+Berkeley MVP Data,Open X-Embodiment (v1.0),Open X-Embodiment,xArm,1,0,1,0,0,1,1,0,0,0,template,1,0,480 episodes,12 GB
+Berkeley RPT Data,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,0,1,0,0,1,1,0,0,0,template,1,0,960 episodes,41 GB
+KAIST Nonprehensile,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,0,0,0,0,1,1,0,0,0,natural,1,1,201 episodes,12 GB
+QUT Dynamic Grasping,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,0,1,0,0,1,1,0,0,0,none,1,1,812 episodes,
+Stanford MaskVIT,Open X-Embodiment (v1.0),Open X-Embodiment,Sawyer,1,0,0,0,0,1,1,0,0,0,none,1,0,"9,200 episodes",76 GB
+LSMO Dataset,Open X-Embodiment (v1.0),Open X-Embodiment,Cobotta,1,0,0,0,0,1,1,0,0,0,natural,1,0,50 episodes,
+DLR Sara Pour,Open X-Embodiment (v1.0),Open X-Embodiment,DLR SARA,1,0,0,0,0,1,1,0,0,0,none,1,1,100 episodes,3 GB
+DLR Sara Grid Clamp,Open X-Embodiment (v1.0),Open X-Embodiment,DLR SARA,1,0,0,0,0,1,1,0,0,0,none,1,1,100 episodes,2 GB
+DLR Wheelchair Shared,Open X-Embodiment (v1.0),Open X-Embodiment,DLR EDAN,1,0,0,0,0,1,1,0,0,0,template,1,1,100 episodes,3 GB
+ASU Tabletop,Open X-Embodiment (v1.0),Open X-Embodiment,UR5,1,0,0,0,0,1,1,0,0,0,template,1,0,110 episodes,1 GB
+Stanford RoboCook,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,1,0,0,0,1,1,0,0,0,template,1,0,"2,460 episodes",125 GB
+ETH Agent Affordances,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,0,1,0,0,0,1,1,0,0,0,template,1,0,120 episodes,17 GB
+Imperial Wrist Cam,Open X-Embodiment (v1.0),Open X-Embodiment,Sawyer,1,0,1,0,0,0,0,0,0,0,natural,1,0,170 episodes,
+CMU Franka Pick-Insert,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,0,1,0,0,1,1,0,0,0,template,1,1,520 episodes,50 GB
+QUT Dexterous,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,0,1,0,0,1,1,0,0,0,natural,1,0,200 episodes,
+MPI Muscular Proprioception,Open X-Embodiment (v1.0),Open X-Embodiment,PAMY2,0,0,0,0,0,1,1,0,0,0,none,1,1,256 episodes,
+UIUC D3Field,Open X-Embodiment (v1.0),Open X-Embodiment,Kinova Gen3,1,1,0,0,0,1,1,0,0,0,none,1,0,196 episodes,16 GB
+Austin Mutex,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,0,1,0,0,1,1,0,0,0,natural,1,0,"1,500 episodes",21 GB
+Berkeley Fanuc,Open X-Embodiment (v1.0),Open X-Embodiment,Fanuc Mate,1,0,1,0,0,1,1,0,0,0,natural,1,1,415 episodes,9 GB
+CMU Food Manipulation,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,0,1,0,0,1,1,0,0,0,template,1,1,"4,200 episodes",720 GB
+CMU Play Fusion,Open X-Embodiment (v1.0),Open X-Embodiment,Franka,1,0,0,0,0,1,1,0,0,0,natural,1,0,576 episodes,7 GB
+CMU Stretch,Open X-Embodiment (v1.0),Open X-Embodiment,Hello Stretch,1,0,0,0,0,0,0,0,0,0,template,1,0,135 episodes,1 GB
+RECON,Open X-Embodiment (v1.0),Open X-Embodiment,Jackal,1,1,1,0,0,1,1,0,0,0,none,1,0,"11,830 episodes",19 GB
+CoryHall,Open X-Embodiment (v1.0),Open X-Embodiment,RC Car,1,0,0,0,0,0,0,0,0,0,none,1,0,"7,328 episodes",1 GB
+SACSoN,Open X-Embodiment (v1.0),Open X-Embodiment,TurtleBot 2,1,1,0,0,0,1,1,0,0,0,none,1,0,"3,000 episodes",7 GB
+RoboVQA,Open X-Embodiment (v1.0),Open X-Embodiment,Google Robot,1,1,0,0,0,1,1,0,0,0,natural,1,0,"61,153 episodes",
+ALOHA,Open X-Embodiment (v1.0),Open X-Embodiment,ViperX Bimanual,1,0,1,0,0,1,1,0,0,0,template,1,0,451 episodes,
+DROID,Open X-Embodiment (v1.1),Open X-Embodiment,Franka,1,1,1,0,0,1,1,0,0,0,natural,1,0,"92,233 episodes",1670 GB
+ConqHose,Open X-Embodiment (v1.1),Open X-Embodiment,Spot,1,0,0,0,0,1,1,0,0,0,natural,1,0,139 episodes,3 GB
+DobbE,Open X-Embodiment (v1.1),Open X-Embodiment,Hello Stretch,1,1,1,0,0,1,1,0,0,0,natural,1,0,"5,208 episodes",21 GB
+FMB,Open X-Embodiment (v1.1),Open X-Embodiment,Franka,1,1,1,0,0,1,1,0,0,0,template,1,0,"1,804 episodes",357 GB
+IO-AI Office PickPlace,Open X-Embodiment (v1.1),Open X-Embodiment,Human,1,1,1,0,0,1,1,0,0,0,template,1,0,"3,847 episodes",89 GB
+MimicPlay,Open X-Embodiment (v1.1),Open X-Embodiment,Franka,1,0,0,0,0,1,1,0,0,0,none,1,0,378 episodes,7 GB
+MobileALOHA,Open X-Embodiment (v1.1),Open X-Embodiment,MobileALOHA,1,0,0,0,0,1,1,0,0,0,template,1,0,276 episodes,48 GB
+RoboSet,Open X-Embodiment (v1.1),Open X-Embodiment,Franka,1,1,1,0,0,1,1,0,0,0,natural,1,0,"18,250 episodes",179 GB
+TidyBot,Open X-Embodiment (v1.1),Open X-Embodiment,TidyBot,0,0,0,0,0,0,0,0,0,0,mixed,1,0,24 episodes,
+VIMA,Open X-Embodiment (v1.1),Open X-Embodiment,UR5,1,0,0,0,0,1,1,0,0,0,mixed,1,0,"660,103 episodes",1390 GB
+SPOC,Open X-Embodiment (v1.1),Open X-Embodiment,Hello Stretch,1,1,1,0,0,1,1,0,0,0,mixed,1,0,"233,000 episodes",765 GB
+Plex RoboSuite,Open X-Embodiment (v1.1),Open X-Embodiment,Franka,1,1,1,0,0,1,1,0,0,0,none,1,0,450 episodes,1 GB
